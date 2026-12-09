@@ -48,7 +48,7 @@ Key points:
 - **Numerical Aperture (NA)**:  
   - Defines the acceptance cone of the fiber.  
   - Light must enter within this cone to be transmitted properly; otherwise, it refracts out of the core.  
-
+ 
 ---
 ## Circuit diagram
 

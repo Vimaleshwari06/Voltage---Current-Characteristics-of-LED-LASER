@@ -2,7 +2,7 @@
 # Fiber Optic LED and LASER Characteristics
 
 ## AIM
-- To study and plot the V-I characteristics of fiber optic LED (850 nm) source for the CW.  
+- To study and plot the V-I characteristics of fiber optic LED (850 nm) source for the CW.
 - To study  and plot the V-I characteristics of fiber optic LASER (1310 nm) source for the CW.  
 
 ---
